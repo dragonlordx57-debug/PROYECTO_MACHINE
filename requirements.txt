@@ -1,0 +1,7 @@
+# Dependencias necesarias para la aplicación
+numpy
+pandas
+polars
+nltk
+fastapi
+google-generativeai
